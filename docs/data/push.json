@@ -1,0 +1,12 @@
+{
+ "created_at": "2026-12-14T14:52+09:00",
+ "suggestions": [
+  {
+   "body": "휘발유값이 내리는 중이에요.",
+   "from": "yellow",
+   "product": "휘발유",
+   "title": "휘발유 신호",
+   "to": "green"
+  }
+ ]
+}
